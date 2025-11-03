@@ -24,7 +24,7 @@ Se é novo(a) na equipe ou um(a) novo(a) colaborador(a):
 2.  **Entenda a Arquitetura:** Consulte a [Arquitetura do Sistema](Arquitetura-do-Sistema) para compreender como as partes se integram.
 3.  **Explore as Regras:** Veja o [Manual de Regras de Negócio](Manual-de-Regras-de-Negocio) para saber como o e-commerce funciona em termos de fluxo de pagamento, inventário, etc.
 -->
-
+<!--
 ## 🔗 Seções Principais
 
 A navegação completa está disponível na barra lateral, mas aqui estão as secções mais importantes:
@@ -33,3 +33,4 @@ A navegação completa está disponível na barra lateral, mas aqui estão as se
 * **[Infraestrutura e Deploy](Infraestrutura-e-Deploy):** Ambientes, CI/CD e monitoramento.
 * **[APIs e Integrações](APIs-e-Integracoes):** Documentação de endpoints e serviços externos (Pagamentos, Frete).
 * **[Manual de Regras de Negócio](Manual-de-Regras-de-Negocio):** Regras de negócio, catálogo de produtos e gestão de conteúdo.
+-->
